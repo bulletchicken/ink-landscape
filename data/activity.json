@@ -7,39 +7,11 @@
     "url": "https://github.com/bulletchicken",
     "scope": "profile contribution calendar",
     "api": "GitHub GraphQL contributionCalendar",
-    "calendar_total": 2109
+    "calendar_total": 2092
   },
-  "start": "2025-12-07",
-  "end": "2026-12-12",
+  "start": "2025-12-14",
+  "end": "2026-12-15",
   "days": [
-    {
-      "date": "2025-12-07",
-      "contributions": 2
-    },
-    {
-      "date": "2025-12-08",
-      "contributions": 10
-    },
-    {
-      "date": "2025-12-09",
-      "contributions": 1
-    },
-    {
-      "date": "2025-12-10",
-      "contributions": 1
-    },
-    {
-      "date": "2025-12-11",
-      "contributions": 1
-    },
-    {
-      "date": "2025-12-12",
-      "contributions": 1
-    },
-    {
-      "date": "2025-12-13",
-      "contributions": 1
-    },
     {
       "date": "2025-12-14",
       "contributions": 1
@@ -1494,6 +1466,18 @@
     },
     {
       "date": "2026-12-12",
+      "contributions": 0
+    },
+    {
+      "date": "2026-12-13",
+      "contributions": 0
+    },
+    {
+      "date": "2026-12-14",
+      "contributions": 0
+    },
+    {
+      "date": "2026-12-15",
       "contributions": 0
     }
   ]
